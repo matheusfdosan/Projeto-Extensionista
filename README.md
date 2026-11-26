@@ -60,13 +60,18 @@ FEITO!
 
 
 
+## Etapa 4
 
-
-
-
-
-
-
+Artigo PDF disponibilizado
+Dashboard navegável
+Nomear o que esse dashboard faz (título básico). Transtornos e Desenvolvimentos, por exemplo.
+Tech:
+    - PowerBI
+    - Streamlit
+    - Plothy
+    - Excel
+Eplicar ferramentas, oq fizemos, no que elas ajudaram
+O que o dashboard entrega de visualização
 
 
 
